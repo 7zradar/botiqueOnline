@@ -1,5 +1,5 @@
 
-package BoutiqueOnline.servicio;
+package BoutiqueOnline.Servicio;
 
 //UserDetail para integrar con spring securtiy
 

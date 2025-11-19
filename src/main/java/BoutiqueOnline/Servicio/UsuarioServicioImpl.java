@@ -1,4 +1,4 @@
-package BoutiqueOnline.servicio;
+package BoutiqueOnline.Servicio;
 
 import BoutiqueOnline.Repositorio.UsuarioRepositorio;
 import BoutiqueOnline.modelo.Usuario;
